@@ -1,2 +1,0 @@
-Oi!
-Aqui você terá acesso a um guia prático para programar em C (e uma ajuda eventual em Algoritmo). Apenas se lembre que esta leitura rápida não dispensa a leitura dos livros para um entendimento completo e efetivo das estruturas! Use este guia apenas para eventuais dúvidas ao programar.
