@@ -32,3 +32,5 @@ Da mesma forma em que você faria em uma variável normal. Entretanto, você pod
 	    printf("Digite a nota: ");
 	    scanf("%f", &nota[i]);
     }
+
+[Clica aqui pra ver um PowerPoint sobre Vetores!](https://www.dropbox.com/s/iqxoop9p6iusn9z/Aula%2003%20-%20Vetores%20em%20C.pdf?dl=0)
